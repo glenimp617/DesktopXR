@@ -35,7 +35,7 @@
 - Desktop Overlay - Dynamic aspect ratio adjustment
 
 #### Miscellaneous
-- Configurator - Automatic saving of settings
+- Configurator - Auto Save
 - Configurator - Real-time resolution display
 - DataBridge - Improved web overlay lifecycle performance
 
