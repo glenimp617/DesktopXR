@@ -19,8 +19,8 @@
 - Adjustable sizing, chroma key and transparency controls
 
 #### FocusCore Gen2
-- Improved Variable Rate Shading (VRS) performance
-- Supersampling support for Native and VRS modes
+- Improved VRS performance
+- Supersampling for Native and VRS modes
 
 #### Overlays
 - Desktop - Illuminate your surroundings with dynamic, screen-matched colours (Ambilight effect)
