@@ -15,27 +15,29 @@
 # v1.10.0 - In Development
 
 #### Mixed Reality
-- Camera display through shapes, templates and full passthrough mode
-- Optional resizing, chroma key and transparency
+- Camera integration with custom shapes, templates and full passthrough mode
+- Adjustable sizing, chroma key and transparency controls
 
 #### FocusCore Gen2
-- VRS Performance Improvements
-- Supersampling for Native and VRS modes
+- Improved Variable Rate Shading (VRS) performance
+- Supersampling support for Native and VRS modes
 
 #### Overlays
-- Desktop - Illuminate the surrounding space with dynamic, screen-matched colours (Ambilight effect)
-- Desktop - Landscape & Portrait modes
-- Desktop - Smoother curve (thanks to jeffgreenhut for helping with the mesh rendering)
-- HUD - Discord chat for everyone
-- Web - Now supports Discord via streamkit.discord.com/overlay
+- Desktop - Illuminate your surroundings with dynamic, screen-matched colours (Ambilight effect)
+- Desktop - Landscape and portrait display modes
+- Desktop - Smoother screen curvature (thanks to @jeffgreenhut for assistance with mesh rendering)
+- HUD - Discord chat now available to all users
+- Web - Discord StreamKit overlay support via https://streamkit.discord.com/overlay
 
-### Companion
-- 16K 360 Environments
+#### Companion
+- High-resolution 16K 360° environments
+- Desktop Overlay - 3D movie mode support
+- Desktop Overlay - Dynamic aspect ratio adjustment
 
-#### Misc
-- Configurator - Auto-save
-- Configurator - Live resolution display
-- Databridge - Improved web lifecycle performance
+#### Miscellaneous
+- Configurator - Automatic saving of settings
+- Configurator - Real-time resolution display
+- DataBridge - Improved web overlay lifecycle performance
 
 ---
 
