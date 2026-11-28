@@ -25,12 +25,12 @@
 #### Overlays
 - Desktop - Illuminate your surroundings with dynamic, screen-matched colours (Ambilight effect)
 - Desktop - Landscape and portrait display modes
-- Desktop - Smoother screen curvature (thanks to @jeffgreenhut for assistance with mesh rendering)
+- Desktop - Smoother screen curve (thanks to @jeffgreenhut for assistance with mesh rendering)
 - HUD - Discord chat now available to all users
 - Web - Discord StreamKit overlay support via https://streamkit.discord.com/overlay
 
 #### Companion
-- High-resolution 16K 360° environments
+- High-resolution 16K 360 environments
 - Desktop Overlay - 3D movie mode support
 - Desktop Overlay - Dynamic aspect ratio adjustment
 
