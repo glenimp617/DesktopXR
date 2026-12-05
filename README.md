@@ -7,7 +7,7 @@
   <br>Discord: https://discord.gg/vBEuVwDV8
 </p>
 
-# v1.10.0 - In Development
+# v1.10.0 - Beta available in Discord
 
 #### Mixed Reality
 - Camera integration with custom shapes, templates and full passthrough mode
