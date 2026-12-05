@@ -13,9 +13,11 @@
 - Camera integration with custom shapes, templates and full passthrough mode
 - Adjustable sizing, chroma key and transparency controls
 
-#### FocusCore Gen2
+#### Gaming
 - Improved VRS performance
 - Supersampling for Native and VRS modes
+- World Scale
+- 3D Depth
 
 #### Overlays
 - Desktop - Illuminate your surroundings with dynamic, screen-matched colours (Ambilight effect)
