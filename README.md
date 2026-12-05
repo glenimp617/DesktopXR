@@ -52,7 +52,7 @@ This app will always remain free 🙂
 
 - OpenXR API layer
 - DirectX 11 & 12 rendering
-- **FocusCore** - Fixed and eye-tracked foveated rendering
+- **FocusCore Gen2** - Fixed and eye-tracked foveated rendering
 - **MotionCore** - Adaptive 2× and 3× frame generation (NVIDIA GPU)
 - **VisionCore** - Advanced image processing
 - FOV cropping
@@ -61,6 +61,7 @@ This app will always remain free 🙂
 - Customisable heads-up display
 - Web overlays
 - GPU performance benchmarking
+- Companion App for 2D gaming, 3D movie watching!
 - Minimal performance overhead
 - Simple MSI installer
 - Clean uninstall support
