@@ -1,15 +1,9 @@
 <p align="center">
-  ALL SPONSORSHIPS GO TO CANCER RESEARCH UK - <a href="sponsorships/README.md">READ MORE</a>
-  <br><a href="https://www.cancerresearchuk.org"><img src="images/canceruk.png" width="1200"></a>
-</p>
-
----
-
-<p align="center">
   <img src="images/desktopxr-banner.png" width="1200">
   <br>Compatible with all OpenXR VR Headsets
   <br>Launched 15th February 2026
   <br><a href="mailto:desktopxr@gmail.com">desktopxr@gmail.com</a>
+  <br>Discord: https://discord.gg/vBEuVwDV8
 </p>
 
 # v1.10.0 - In Development
