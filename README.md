@@ -2,7 +2,8 @@
   <img src="images/desktopxr-banner.png" width="1200">
   <br>Compatible with all OpenXR VR Headsets
   <br>Launched 15th February 2026
-  <br><a href="mailto:desktopxr@gmail.com">desktopxr@gmail.com</a>
+  <br>
+  <br>Email: <a href="mailto:desktopxr@gmail.com">desktopxr@gmail.com</a>
   <br>Discord: https://discord.gg/vBEuVwDV8
 </p>
 
