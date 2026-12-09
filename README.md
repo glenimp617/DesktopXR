@@ -289,5 +289,11 @@ Thank you to everyone supporting DesktopXR!
         <sub><b>kjclock-cellfone</b></sub>
       </a>
     </td>
+    <td align="center">
+      <a href="https://github.com/Rayman55">
+        <img src="https://github.com/Rayman55.png" width="60" height="60"><br>
+        <sub><b>Rayman55</b></sub>
+      </a>
+    </td>
   </tr>
 </table>
