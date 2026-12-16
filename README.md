@@ -4,7 +4,7 @@
   <br>Launched 15th February 2026
   <br>
   <br>Email: <a href="mailto:desktopxr@gmail.com">desktopxr@gmail.com</a>
-  <br>Discord: https://discord.gg/vBEuVwDV8
+  <br>Discord: https://discord.gg/swNpMJDxCc
 </p>
 
 # v1.10.0 - Beta available in Discord
