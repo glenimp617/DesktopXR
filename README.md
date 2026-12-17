@@ -28,7 +28,7 @@
 
 #### Companion
 - High-resolution 16K 360 environments
-- Desktop Overlay - 3D movie mode support
+- Desktop Overlay - 3D movie mode (SBS/OU)
 - Desktop Overlay - Dynamic aspect ratio adjustment
 
 #### Miscellaneous
