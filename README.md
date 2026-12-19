@@ -9,6 +9,12 @@
 
 # v1.10.0 - Beta available in Discord
 
+<p align="center">
+<a href="https://youtu.be/wT-i78YqRpE">
+<img width="800" height="450" alt="dxr1100-800" src="https://github.com/user-attachments/assets/a9666448-9c81-4858-a423-1d959d9e0ca1" />
+</a>
+</p>
+
 #### Mixed Reality
 - Camera integration with custom shapes, templates and full passthrough mode
 - Adjustable sizing, chroma key and transparency controls
