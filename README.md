@@ -16,6 +16,7 @@
 #### Gaming
 - Improved VRS performance
 - Supersampling for Native and VRS modes
+- Native Quad View support for Assetto Corsa Evo
 - World Scale
 - 3D Depth
 
