@@ -69,7 +69,7 @@ This app will always remain free 🙂
 - Customisable heads-up display
 - Web overlays
 - GPU performance benchmarking
-- Companion App for 2D gaming, 3D movie watching!
+- Companion App for 2D gaming & 3D movie watching!
 - Minimal performance overhead
 - Simple MSI installer
 - Clean uninstall support
