@@ -18,7 +18,7 @@
 #### Mixed Reality
 - USB camera integration with custom overlay shapes, templates and full passthrough mode.
 - Adjustable camera and overlay sizing; overlay rotation and directinput mapping; chroma key and transparency controls.
-
+<br>
 - SpatialLock: Keeps real-world controls precisely aligned within VR, preventing camera overlay drift.
 - Auto-align: Automatically detects your real-world controls and adjusts the size and overlay.
 
