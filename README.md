@@ -16,8 +16,9 @@
 </p>
 
 #### Mixed Reality
-- Camera integration with custom shapes, templates and full passthrough mode
-- Adjustable sizing, chroma key and transparency controls
+- SpatialLock: Keeps real-world controls precisely aligned within VR, preventing camera overlay drift.
+- USB camera integration with custom overlay shapes, templates and full passthrough mode.
+- Adjustable camera sizing, chroma key and transparency controls.
 
 #### Gaming
 - Improved VRS performance
