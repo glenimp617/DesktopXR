@@ -69,7 +69,7 @@ This app will always remain free 🙂
 - FOV cropping
 - Desktop overlay with multi-monitor support
 - HDR to SDR tone mapping
-- Customisable heads-up display
+- Customisable heads-up display (inc OBS, YouTube and Discord)
 - Web overlays
 - GPU performance benchmarking
 - Companion App for 2D gaming & 3D movie watching!
