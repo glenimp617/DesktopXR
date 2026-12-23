@@ -43,6 +43,7 @@
 #### Miscellaneous
 - DesktopXR - Meta Runtime Support
 - Configurator - Auto Save
+- Configurator - Game Tweaks
 - Configurator - Real-time resolution display
 - DataBridge - Improved web overlay lifecycle performance
 
