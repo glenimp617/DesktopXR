@@ -65,6 +65,7 @@ This app will always remain free 🙂
 - **FocusCore Gen2** - Fixed and eye-tracked foveated rendering
 - **MotionCore** - Adaptive 2× and 3× frame generation (NVIDIA GPU)
 - **VisionCore** - Advanced image processing
+- **Mixed Reality** with SpatialLock
 - FOV cropping
 - Desktop overlay with multi-monitor support
 - HDR to SDR tone mapping
