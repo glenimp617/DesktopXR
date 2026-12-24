@@ -7,53 +7,6 @@
   <br>Discord: https://discord.gg/swNpMJDxCc
 </p>
 
-# v1.10.0 - Beta available in Discord
-
-<p align="center">
-<a href="https://youtu.be/wT-i78YqRpE">
-<img width="400" height="225" alt="dxr1100-800" src="https://github.com/user-attachments/assets/a9666448-9c81-4858-a423-1d959d9e0ca1" />
-</a>
-
-<a href="https://youtu.be/3HQgtulwMjg">
-<img width="400" height="225" alt="dxr1100sl-800" src="https://github.com/user-attachments/assets/307fd078-73d4-44a6-8df0-b903b638474d" />
-</a>
-
-</p>
-
-#### Mixed Reality
-- USB camera integration with overlay shapes, custom templates and full passthrough mode.
-- Adjustable camera and overlay sizing; overlay rotation and directinput mapping; chroma key and transparency controls.
-- SpatialLock BETA: Keeps real-world controls precisely aligned within VR, preventing camera overlay drift.
-- Auto-align: Automatically detects your real-world controls and adjusts the size and overlay.
-
-#### Gaming
-- Improved VRS performance
-- Supersampling for Native and VRS modes
-- Native Quad View support for Assetto Corsa Evo
-- World Scale
-- 3D Depth
-
-#### Overlays
-- Desktop - Illuminate your surroundings with dynamic, screen-matched colours (Ambilight effect)
-- Desktop - Landscape and portrait display modes
-- Desktop - Smoother screen curve (thanks to @jeffgreenhut for assistance with mesh rendering)
-- HUD - Discord chat now available to all users
-- Web - Discord StreamKit overlay support via https://streamkit.discord.com/overlay
-
-#### Companion
-- High-resolution 16K 360 environments
-- Desktop Overlay - 3D movie mode (SBS/OU)
-- Desktop Overlay - Dynamic aspect ratio adjustment
-
-#### Miscellaneous
-- DesktopXR - Meta Runtime Support
-- Configurator - Auto Save
-- Configurator - Game Tweaks
-- Configurator - Real-time resolution display
-- DataBridge - Improved web overlay lifecycle performance
-
----
-
 # DesktopXR
 
 DesktopXR is an advanced OpenXR API layer designed to enhance VR performance, visual quality and usability. Powered by FocusCore, MotionCore and VisionCore, it combines intelligent fixed and eye-tracked foveated rendering, adaptive frame generation and advanced image processing with fully integrated desktop and web overlays, heads-up displays and performance benchmarking tools.
