@@ -13,6 +13,11 @@
 <a href="https://youtu.be/wT-i78YqRpE">
 <img width="400" height="225" alt="dxr1100-800" src="https://github.com/user-attachments/assets/a9666448-9c81-4858-a423-1d959d9e0ca1" />
 </a>
+
+<a href="https://youtu.be/3HQgtulwMjg">
+<img width="800" height="450" alt="dxr1100sl-800" src="https://github.com/user-attachments/assets/307fd078-73d4-44a6-8df0-b903b638474d" />
+</a>
+
 </p>
 
 #### Mixed Reality
