@@ -12,10 +12,9 @@
 <img width="400" height="225" alt="dxr1100-800" src="https://github.com/user-attachments/assets/a9666448-9c81-4858-a423-1d959d9e0ca1" />
 </a>
 
-<a href="https://youtu.be/3HQgtulwMjg">
-<img width="400" height="225" alt="dxr1100sl-800" src="https://github.com/user-attachments/assets/307fd078-73d4-44a6-8df0-b903b638474d" />
+<a href="https://youtu.be/zPbYZNaqYEU">
+<img width="400" height="225" alt="dxr1100sl2-800" src="https://github.com/user-attachments/assets/eece5a46-89ed-43ab-b12d-1e63d5800bf1" />
 </a>
-
 </p>
 
 # DesktopXR v1.10.x
