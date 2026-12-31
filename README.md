@@ -19,12 +19,6 @@
 
 # DesktopXR v1.10.x
 
-#### Upcoming in v1.10.3
-- Improved camera calibration
-- Improved SpatialLock auto-alignment
-- Passthrough mode becomes Spotlight
-- Added additional wheel templates
-
 #### Mixed Reality
 - USB camera integration with overlay shapes, custom templates and full passthrough mode.
 - Adjustable camera and overlay sizing; overlay rotation and directinput mapping; chroma key and transparency controls.
