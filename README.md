@@ -19,6 +19,11 @@
 
 # DesktopXR v1.10.x
 
+#### Upcoming v1.10.4
+- Camera overlay rendering for AMS2 (all modes)
+- Camera overlay rendering for Assetto Corsa Evo (all modes)
+- Improved Quad Views for Assetto Corsa Evo (FSR upscaling)
+
 #### Mixed Reality
 - USB camera integration with overlay shapes, custom templates and full passthrough mode.
 - Adjustable camera and overlay sizing; overlay rotation and directinput mapping; chroma key and transparency controls.
